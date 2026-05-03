@@ -4,6 +4,12 @@ Graduate researcher focused on **biomaterials**, **lignin-based systems**, **alg
 
 I use GitHub to organize academic documentation, improve version-control skills, and build a structured public portfolio around research, scientific writing, and reproducible project organization.
 
+## Academic Identity
+
+- **Name:** Milad Tahmaseb Nezhad
+- **ORCID:** [0009-0005-3390-2179](https://orcid.org/0009-0005-3390-2179)
+- **Main research direction:** biomaterials, lignin-based systems, alginate hydrogels, and controlled oral drug delivery
+
 ## Research Focus
 
 My current academic interests include:
@@ -23,7 +29,7 @@ I am developing practical skills in:
 - Git and GitHub workflows
 - Markdown-based documentation
 - Repository organization
-- GitHub Desktop and VS Code workflows
+- GitHub Desktop and Visual Studio Code workflows
 - Research data organization
 - Scientific writing and academic portfolio development
 - Python-oriented research automation and data analysis workflows
